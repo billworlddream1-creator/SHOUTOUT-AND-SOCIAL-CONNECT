@@ -1,0 +1,9 @@
+{
+  "name": "Shoutout & Social Connect",
+  "description": "A world-class video conferencing and social platform featuring virtual class meetings, individual calls, real-time AI-powered chat, and a global social hub for connecting people across the world.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
